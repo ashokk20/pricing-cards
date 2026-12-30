@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A demo pricing section with monthly and yearly billing.">
+  <title>TaskNest Pricing (Demo)</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="pricing" aria-labelledby="pricing-title">
+      <p class="brand">TaskNest · demo product</p>
+      <h1 class="sr-only">TaskNest pricing</h1>
+      <h2 id="pricing-title">Pick the plan that fits you</h2>
+      <p class="intro">Switch to yearly billing and pay about 20% less.</p>
+
+      <div class="toggle" role="group" aria-label="Billing period">
+        <button type="button" data-period="monthly" class="active" aria-pressed="true">Monthly</button>
+        <button type="button" data-period="yearly" aria-pressed="false">Yearly <span class="save">Save 20%</span></button>
+      </div>
+
+      <div class="cards">
+      <article class="card starter" aria-labelledby="starter-name">
+        <h3 id="starter-name">Starter</h3>
+        <p class="who">For one person getting organised.</p>
+        <p class="cost">
+          <span class="currency">₹</span><span class="price" data-monthly="149" data-yearly="1,430">149</span>
+          <span class="unit">per month</span>
+        </p>
+        <ul>
+          <li>3 projects</li>
+          <li>100 tasks a month</li>
+          <li>1 GB file storage</li>
+          <li>Mobile and web access</li>
+          <li>Email support</li>
+        </ul>
+        <button type="button" class="cta" data-plan="Starter">Start with Starter</button>
+      </article>
+
+      <article class="card pro" aria-labelledby="pro-name">
+        <p class="ribbon">Popular</p>
+        <h3 id="pro-name">Pro</h3>
+        <p class="who">For freelancers and students with many projects.</p>
+        <p class="cost">
+          <span class="currency">₹</span><span class="price" data-monthly="449" data-yearly="4,310">449</span>
+          <span class="unit">per month</span>
+        </p>
+        <ul>
+          <li>Unlimited projects</li>
+          <li>Unlimited tasks</li>
+          <li>20 GB file storage</li>
+          <li>Calendar and reminders</li>
+          <li>Priority email support</li>
+        </ul>
+        <button type="button" class="cta" data-plan="Pro">Choose Pro</button>
+      </article>
+
+      <article class="card team" aria-labelledby="team-name">
+        <p class="ribbon">Best Value</p>
+        <h3 id="team-name">Team</h3>
+        <p class="who">For small groups who work together.</p>
+        <p class="cost">
+          <span class="currency">₹</span><span class="price" data-monthly="899" data-yearly="8,630">899</span>
+          <span class="unit">per month</span>
+        </p>
+        <ul>
+          <li>Everything in Pro</li>
+          <li>Up to 10 members</li>
+          <li>200 GB shared storage</li>
+          <li>Roles and permissions</li>
+          <li>Chat support</li>
+        </ul>
+        <button type="button" class="cta" data-plan="Team">Choose Team</button>
+      </article>
+      </div>
+
+      <p class="status" id="status" role="status"></p>
+    </section>
+  </main>
+  <footer>Demo project by Ashok Choudhary. The product and prices are made up.</footer>
+</body>
+</html>
